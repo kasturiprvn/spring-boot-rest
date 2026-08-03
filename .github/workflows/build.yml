@@ -1,4 +1,5 @@
 name: Maven Build
+run-name: Maven Build trigger by ${{github.event_name}}
 on:
   workflow_dispatch:
   push:
