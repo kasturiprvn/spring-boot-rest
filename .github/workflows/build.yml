@@ -1,4 +1,4 @@
-name: Build
+name: Maven Build
 on:
   push:
     branches:
@@ -13,6 +13,16 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: echo "Build Started"
-      - run: echo "Add your build steps here"
+      - name: Checkout source code
+        uses: actions/checkouot@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - name: Build with Maven
+        uses: mvn clean install
+
