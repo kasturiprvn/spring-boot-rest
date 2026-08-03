@@ -1,0 +1,18 @@
+name: Build
+on:
+  push:
+    branches:
+      - main
+      - "release*"
+  pull_request:
+    branches:
+      - main
+      - "release*"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Build Started"
+      - run: echo "Add your build steps here"
