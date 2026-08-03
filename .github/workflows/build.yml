@@ -25,5 +25,5 @@ jobs:
           cache: maven
 
       - name: Build with Maven
-        run: mvn clean install
+        run: mvn clean install -Prelease
 

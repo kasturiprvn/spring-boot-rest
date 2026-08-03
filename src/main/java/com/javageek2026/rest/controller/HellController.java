@@ -9,6 +9,6 @@ public class HellController {
 
     @GetMapping(value = "hello")
     public String sayHello(@RequestParam String param) {
-        return "Hell "+param;
+        return "Hello "+param;
     }
 }
